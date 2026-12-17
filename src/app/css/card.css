@@ -1,0 +1,69 @@
+.card {
+    width: 20vw;
+    height: 41vh;
+    border: 3px solid transparent;
+    background:
+    linear-gradient(0deg, white,red) border-box;
+    border-radius: 25px;
+}
+
+.title{
+    height: 25%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px 25px 0 0 ;
+}
+
+.the_h1{
+    height: 50%;
+    display: flex;
+    padding-left: 80%;
+    background-color: rgb(255, 0, 0);
+    align-items: center;
+    width:100%;
+    border-radius: 25px 25px 0 0;
+}
+
+.the_h1 h1{
+    font-size: clamp(0.5rem, 2vw, 1rem);
+    color: white;
+    display: inline-block;
+    margin: 0;
+}
+
+.the_p{
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    width: 100%;
+}
+
+p{
+    display: inline-block;
+    margin: auto;
+    margin-block: 1vh;
+    color: black;
+    font-weight: 800;
+    font-size: clamp(1rem, 2.5vw, 2.25rem);
+}
+
+.image{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    border-radius: 0 0 25px 25px;
+}
+
+img{
+    width: 100%;
+    border-radius: 0 0 25px 25px;
+    background-image: linear-gradient(rgb(0 0 0  / 0.85), rgb(0 0 0 / 0.85)),
+    url(https://static.wikia.nocookie.net/pokemon-fano/images/6/6f/Poke_Ball.png/revision/latest?cb=20140520015336);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}

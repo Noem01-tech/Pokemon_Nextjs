@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.loading_img{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    background-color: #26547c;
+}
+
+.loading_img img{
+    width: 80%;
+    height: 100vh;
+}
+
+.all{
+    width: 100vw;
+    height: auto;
+    display: flex;
+    justify-content: center;
+}
+
+.content_all{
+    width: 90%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 25px;
+}
+
+.grid{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+} 
+
+h1{
+    display: inline-block;
+    margin-top: 5vh;
+}
+
+.content{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+    border-radius: 25px;
+    padding-top: 3vh;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3vw;
+    padding-inline: auto;
+    margin-top: 5vh;
+    overflow-y: scroll;
+    scrollbar-width: thin;
+  scrollbar-color: #94a3b8 transparent;
+  background-image: 
+    linear-gradient(rgba(0 0 0 /0.5)),
+    url("/pokeball_background.jpg");
+  background-size: cover;
+  background-position: center;
+}

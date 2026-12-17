@@ -1,5 +1,6 @@
 import { Card } from "../card";
 
+
 export async function GetListPokemon(){
     const recup=await fetch('https://pokeapi.co/api/v2/pokemon/?limit=100');
     if(!recup.ok){

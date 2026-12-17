@@ -1,4 +1,4 @@
-
+import "../css/card.css"
 
 type CardProps={
     id:string |number,
@@ -14,10 +14,17 @@ export function Card({ id, name, picture }: CardProps){
         <>
             <div className="card">
                 <div className="title">
-                    <h1># {formatId(id)}</h1>
-                    <p>{name}</p>
+                    <div className="the_h1">
+                        <h1># {formatId(id)}</h1>
+                    </div>
+                    <div className="the_p">
+                        <p>{name}</p>
+                    </div>
                 </div>
-                <img src={picture} alt={name} />
+                <div
+                className="image">
+                    <img src={picture} alt={name} />
+                </div>
             </div>
         </>
     )
