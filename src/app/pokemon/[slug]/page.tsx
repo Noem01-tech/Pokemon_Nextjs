@@ -2,7 +2,6 @@ import { Card } from "../../_components/card";
 import { notFound } from "next/navigation";
 import '../../css/pokemon.css'
 import Link from "next/link";
-import { Suspense } from "react";
 
 export default async function GetPokemon({params}:{params:Promise<{slug:string}>}){
     const {slug}= await params;

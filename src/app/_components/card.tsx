@@ -1,4 +1,5 @@
 import "../css/card.css"
+import Link from "next/link";
 
 type CardProps={
     id:string |number,
@@ -12,6 +13,7 @@ export function Card({ id, name, picture }: CardProps){
     }
     return(
         <>
+        <Link href={`/pokemon/detail/${id}`}>
             <div className="card">
                 <div className="title">
                     <div className="the_h1">
@@ -26,6 +28,7 @@ export function Card({ id, name, picture }: CardProps){
                     <img src={picture} alt={name} />
                 </div>
             </div>
+        </Link>
         </>
     )
 }
