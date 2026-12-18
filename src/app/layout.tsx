@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Search } from "./_components/client_component/search";
+import Link from "next/link";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -20,7 +22,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <header>
+          <div className="logo">
+            <img src="/pokeball.png" alt="" />
+          </div>
+          <Link href="/" className="home">Home</Link>
+          <Search></Search>
+        </header>
+        {children}
+        </body>
     </html>
   );
 }

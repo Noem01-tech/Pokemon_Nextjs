@@ -1,0 +1,21 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.grid{
+    width: 100vw;
+    height: auto;
+}
+
+.content_pok{
+    width: 80%;
+    height:100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("/pc_background.jpg");
+    background-repeat:no-repeat;
+    background-size: cover;
+}

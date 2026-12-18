@@ -1,8 +1,7 @@
 import './css/page.css'
 import { GetListPokemon } from "./_components/server_component/listPokemon";
 import { Suspense } from "react";
-
-function App(){
+export default function App(){
 
 return(
   <div className='all'>
@@ -26,7 +25,6 @@ return(
 
 }
 
-export default App
 
 
 
